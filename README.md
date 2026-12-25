@@ -1,7 +1,6 @@
-# Object Pooling Lab
+# Object Pooling
 
 **Name:** Jarell Igene  
-**Student Number:** 100980195 
 
 ## Gameplay Loop
 An interactive, continuous spawning system where the player fires projectiles on command. To maintain performance during rapid fire, projectiles are deactivated after 0.5 seconds and recycled rather than destroyed.
